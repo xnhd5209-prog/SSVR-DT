@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SSVR DT</string>
+    <string name="app_subtitle">3D AR Physics &amp; Hand Tracking Studio</string>
+
+    <!-- Home -->
+    <string name="start_ar_studio">Launch AR Studio</string>
+    <string name="saved_projects">Saved Projects</string>
+    <string name="settings">Settings</string>
+    <string name="arcore_checking">Checking ARCore support…</string>
+    <string name="arcore_supported">ARCore Supported &amp; Ready</string>
+    <string name="arcore_needs_install">ARCore Services update required</string>
+    <string name="arcore_unsupported">ARCore is not supported on this device</string>
+    <string name="arcore_install_prompt">ARCore is required to run real surface tracking. Install or update Google Play Services for AR?</string>
+
+    <!-- Quick features -->
+    <string name="feature_hand_tracking">Hand Tracking</string>
+    <string name="feature_physics">3D Physics</string>
+    <string name="feature_building">3D Building</string>
+    <string name="feature_recording">Video Capture</string>
+
+    <!-- AR HUD -->
+    <string name="status_scanning">Move phone slowly to detect floors, tables &amp; walls…</string>
+    <string name="status_tracking">Tracking • Planes: %1$d • Objects: %2$d • %3$d FPS</string>
+    <string name="status_hand_on">Hand Detected</string>
+    <string name="status_hand_pinch">Pinch Active</string>
+    <string name="camera_permission_needed">Camera permission is required for AR &amp; Hand Tracking.</string>
+    <string name="grant_permission">Grant Permission</string>
+
+    <!-- Tools -->
+    <string name="tool_place">Place</string>
+    <string name="tool_select">Select</string>
+    <string name="tool_magnet">Magnet</string>
+    <string name="tool_push">Push</string>
+    <string name="tool_pull">Pull</string>
+
+    <!-- Shapes -->
+    <string name="shape_cube">Cube</string>
+    <string name="shape_sphere">Sphere</string>
+    <string name="shape_cylinder">Cylinder</string>
+    <string name="shape_pyramid">Pyramid</string>
+    <string name="shape_arch">Arch</string>
+    <string name="shape_platform">Platform</string>
+
+    <!-- Materials -->
+    <string name="mat_matte">Matte</string>
+    <string name="mat_metallic">Metal</string>
+    <string name="mat_glass">Glass</string>
+    <string name="mat_wood">Wood</string>
+    <string name="mat_brick">Brick</string>
+
+    <!-- Actions -->
+    <string name="physics_play">Play Physics</string>
+    <string name="physics_pause">Pause Physics</string>
+    <string name="gravity_settings">Gravity</string>
+    <string name="gravity_strength">Gravity Strength</string>
+    <string name="gravity_dir_down">Down</string>
+    <string name="gravity_dir_up">Up</string>
+    <string name="gravity_dir_left">Left</string>
+    <string name="gravity_dir_right">Right</string>
+    <string name="gravity_dir_forward">Forward</string>
+    <string name="gravity_dir_back">Backward</string>
+
+    <string name="btn_copy">Copy</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_freeze">Freeze</string>
+    <string name="btn_unfreeze">Unfreeze</string>
+    <string name="btn_rotate">Rotate</string>
+    <string name="btn_size_up">Larger</string>
+    <string name="btn_size_down">Smaller</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_record">Record</string>
+    <string name="btn_stop_record">Stop</string>
+
+    <string name="save_project_title">Save AR Project</string>
+    <string name="project_name_hint">Project Name</string>
+    <string name="project_saved">Project saved successfully</string>
+    <string name="project_loaded">Project loaded</string>
+    <string name="no_projects">No saved projects yet</string>
+    <string name="recording_started">Video recording started</string>
+    <string name="recording_saved">Video saved to Movies/SSVR-DT</string>
+    <string name="recording_failed">Failed to start video recording</string>
+    <string name="confirm_reset">Reset the entire AR scene?</string>
+    <string name="yes">Yes</string>
+    <string name="cancel">Cancel</string>
+    <string name="load">Load</string>
+    <string name="back">Back</string>
+
+    <!-- Settings -->
+    <string name="graphics_quality">Graphics Quality</string>
+    <string name="quality_low">Low</string>
+    <string name="quality_medium">Medium</string>
+    <string name="quality_high">High</string>
+    <string name="quality_ultra">Ultra</string>
+    <string name="target_fps">Target FPS</string>
+    <string name="control_sensitivity">Control Sensitivity</string>
+    <string name="camera_autofocus">Camera Auto-Focus</string>
+    <string name="depth_sensing">Depth &amp; Light Estimation</string>
+    <string name="hand_tracking_toggle">Hand Tracking (MediaPipe)</string>
+    <string name="shadow_quality">Shadows &amp; Effects</string>
+    <string name="shadow_off">Off</string>
+    <string name="battery_saver">Battery Saver Mode</string>
+    <string name="language_label">Language</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+</resources>

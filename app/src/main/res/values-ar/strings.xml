@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SSVR DT</string>
+    <string name="app_subtitle">استوديو الواقع المعزز والفيزياء ثلاثية الأبعاد</string>
+
+    <!-- الرئيسية -->
+    <string name="start_ar_studio">تشغيل استوديو الواقع المعزز</string>
+    <string name="saved_projects">المشاريع المحفوظة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="arcore_checking">جاري التحقق من دعم ARCore…</string>
+    <string name="arcore_supported">جهازك يدعم ARCore وجاهز للتشغيل</string>
+    <string name="arcore_needs_install">يلزم تثبيت أو تحديث خدمات ARCore</string>
+    <string name="arcore_unsupported">هذا الجهاز لا يدعم ARCore للواقع المعزز</string>
+    <string name="arcore_install_prompt">يتطلب التطبيق خدمات Google Play للواقع المعزز (ARCore) لتتبع الأسطح الحقيقية. هل تريد التثبيت الآن؟</string>
+
+    <!-- الميزات -->
+    <string name="feature_hand_tracking">تتبع اليد</string>
+    <string name="feature_physics">محرك فيزياء</string>
+    <string name="feature_building">بناء 3D</string>
+    <string name="feature_recording">تصوير فيديو</string>
+
+    <!-- واجهة AR -->
+    <string name="status_scanning">حرّك الهاتف ببطء لاكتشاف الأرضيات والطاولات والجدران…</string>
+    <string name="status_tracking">متصل • الأسطح: %1$d • الأجسام: %2$d • %3$d FPS</string>
+    <string name="status_hand_on">تم اكتشاف اليد</string>
+    <string name="status_hand_pinch">التقاط بالإصبع</string>
+    <string name="camera_permission_needed">مطلوب إذن الكاميرا لتشغيل الواقع المعزز وتتبع اليد.</string>
+    <string name="grant_permission">منح الإذن</string>
+
+    <!-- الأدوات -->
+    <string name="tool_place">وضع</string>
+    <string name="tool_select">تحديد</string>
+    <string name="tool_magnet">مغناطيس</string>
+    <string name="tool_push">دفع</string>
+    <string name="tool_pull">سحب</string>
+
+    <!-- الأشكال -->
+    <string name="shape_cube">مكعب</string>
+    <string name="shape_sphere">كرة</string>
+    <string name="shape_cylinder">أسطوانة</string>
+    <string name="shape_pyramid">هرم</string>
+    <string name="shape_arch">قوس</string>
+    <string name="shape_platform">منصة</string>
+
+    <!-- الخامات -->
+    <string name="mat_matte">مطفي</string>
+    <string name="mat_metallic">معدني</string>
+    <string name="mat_glass">زجاج</string>
+    <string name="mat_wood">خشب</string>
+    <string name="mat_brick">طوب</string>
+
+    <!-- الإجراءات -->
+    <string name="physics_play">تشغيل الفيزياء</string>
+    <string name="physics_pause">إيقاف الفيزياء</string>
+    <string name="gravity_settings">الجاذبية</string>
+    <string name="gravity_strength">قوة الجاذبية</string>
+    <string name="gravity_dir_down">للأسفل</string>
+    <string name="gravity_dir_up">للأعلى</string>
+    <string name="gravity_dir_left">لليسار</string>
+    <string name="gravity_dir_right">لليمين</string>
+    <string name="gravity_dir_forward">للأمام</string>
+    <string name="gravity_dir_back">للخلف</string>
+
+    <string name="btn_copy">نسخ</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_freeze">تجميد</string>
+    <string name="btn_unfreeze">فك التجميد</string>
+    <string name="btn_rotate">تدوير</string>
+    <string name="btn_size_up">تكبير</string>
+    <string name="btn_size_down">تصغير</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_reset">إعادة ضبط</string>
+    <string name="btn_record">تصوير</string>
+    <string name="btn_stop_record">إيقاف</string>
+
+    <string name="save_project_title">حفظ مشروع الواقع المعزز</string>
+    <string name="project_name_hint">اسم المشروع</string>
+    <string name="project_saved">تم حفظ المشروع بنجاح</string>
+    <string name="project_loaded">تم تحميل المشروع</string>
+    <string name="no_projects">لا توجد مشاريع محفوظة بعد</string>
+    <string name="recording_started">بدأ تصوير الفيديو</string>
+    <string name="recording_saved">تم حفظ الفيديو في Movies/SSVR-DT</string>
+    <string name="recording_failed">تعذر بدء تصوير الفيديو</string>
+    <string name="confirm_reset">هل تريد إعادة ضبط المشهد بالكامل؟</string>
+    <string name="yes">نعم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="load">فتح</string>
+    <string name="back">رجوع</string>
+
+    <!-- الإعدادات -->
+    <string name="graphics_quality">جودة الرسومات</string>
+    <string name="quality_low">منخفضة</string>
+    <string name="quality_medium">متوسطة</string>
+    <string name="quality_high">عالية</string>
+    <string name="quality_ultra">فائقة</string>
+    <string name="target_fps">معدل الإطارات (FPS)</string>
+    <string name="control_sensitivity">حساسية التحكم</string>
+    <string name="camera_autofocus">التركيز التلقائي للكاميرا</string>
+    <string name="depth_sensing">تقدير العمق والإضاءة</string>
+    <string name="hand_tracking_toggle">تتبع اليد عبر الكاميرا</string>
+    <string name="shadow_quality">جودة الظلال والمؤثرات</string>
+    <string name="shadow_off">إيقاف</string>
+    <string name="battery_saver">وضع توفير البطارية</string>
+    <string name="language_label">اللغة</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+</resources>
